@@ -9,8 +9,8 @@ Our mission: Enable users to retrieve exactly the information they need, not jus
 👉 [How to contribute?](howToContribute.md)
 
 ## Milestones
-- "Sacherschließung mit Expertenwissen und GND in einer kleinen Spezialbibliothek" submitted for BiblioCon 2027, Nürnberg
-- "KohaLens: A Lightweight Plugin for Knowledge Graph Exploration in Small Libraries" accepted for the International Symposium on Information Sciences 2027, Hamburg
+- **"Sacherschließung mit Expertenwissen und GND in einer kleinen Spezialbibliothek"** submitted for BiblioCon 2027, Nürnberg
+- **"KohaLens: A Lightweight Plugin for Knowledge Graph Exploration in Small Libraries"** accepted for the International Symposium on Information Sciences 2027, Hamburg
 
 ## 📬 Contact
 For questions, collaboration, or to join our community: info@bibliothek-des-handwerks.net or gadziomski@etik.com
